@@ -13,11 +13,7 @@
 ### CAD Development
 
 The custom housing first designs
-!\[Base Housing](../media/base-housing-v1.png)
-!\[Rotating Platform](../media/bottom-cover-v1.png)
-!\[Bottom Cover](../media/rotating-platform-v1.png)
-
-### Design Decisions
+Design Decisions
 
 * Limited the wire-routing arc to 90° to avoid interference with the motor mounting holes.
 * Prioritized structural integrity and component accessibility.
